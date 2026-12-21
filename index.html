@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Реквием по забытой судьбе — VTM Miniatures</title>
+  <meta name="description" content="Миниатюры по нашей хронике Vampire: The Masquerade. Смотрите сцены из игры и поддержите создание новых роликов.">
+  <link rel="canonical" href="https://kdayski.github.io/vtm-miniatures/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="VTM Miniatures">
+  <meta property="og:url" content="https://kdayski.github.io/vtm-miniatures/">
+  <meta property="og:title" content="Реквием по забытой судьбе">
+  <meta property="og:description" content="Короткие истории из ночной Тюмени по нашей настольной игре Vampire: The Masquerade.">
+  <meta property="og:image" content="https://kdayski.github.io/vtm-miniatures/media/requiem-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Реквием по забытой судьбе. Вампирша на фоне красного затмения.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Реквием по забытой судьбе">
+  <meta name="twitter:description" content="Короткие истории из ночной Тюмени по нашей настольной игре Vampire: The Masquerade.">
+  <meta name="twitter:image" content="https://kdayski.github.io/vtm-miniatures/media/requiem-preview.jpg">
+  <meta name="twitter:image:alt" content="Реквием по забытой судьбе. Вампирша на фоне красного затмения.">
+  <meta name="theme-color" content="#09090b">
+  <link rel="image_src" href="https://kdayski.github.io/vtm-miniatures/media/requiem-preview.jpg">
+  <link rel="icon" href="https://kdayski.github.io/vtm-miniatures/favicon.ico" sizes="64x64">
+  <link rel="icon" href="https://kdayski.github.io/vtm-miniatures/icon.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="https://kdayski.github.io/vtm-miniatures/apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="gallery.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M5 4.5q0-2 2-1l14 7.6q1.6.9 0 1.8l-14 7.6q-2 1-2-1z" fill="currentColor"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.6 12.4C-2 6.1 6.1-1 12 5.8 17.9-1 26 6.1 20.4 12.4Z" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="mark.svg" alt="" width="44" height="44">VTM Miniatures</a>
+      <nav aria-label="Навигация">
+        <a href="#gallery">Галерея</a>
+        <a href="#about">О проекте</a>
+        <a class="donate" href="#support"><svg aria-hidden="true"><use href="#heart"/></svg>Поддержать</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Реквием по забытой судьбе">
+      <div class="art"><img src="media/art0.webp" alt="" fetchpriority="high"></div>
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="eyebrow" lang="en">Vampire: The Masquerade</div>
+          <h1>Реквием <span>по забытой судьбе</span></h1>
+          <p>Оживляем сцены из нашей настольной ролевой игры<br class="wide"> в коротких анимационных миниатюрах.</p>
+          <button type="button" class="watch"><svg aria-hidden="true"><use href="#play"/></svg>Смотреть заставку <span>0:30</span></button>
+        </div>
+        <div class="slides" role="group" aria-label="Кадры заставки">
+          <span class="counter" aria-live="polite">01</span>
+          <span class="track"></span>04
+          <button type="button" aria-label="Предыдущий кадр"><svg><use href="#arrow"/></svg></button>
+          <button type="button" aria-label="Следующий кадр"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="wrap gallery" id="gallery">
+      <div class="heading">
+        <h2>Галерея</h2>
+        <div class="filters" role="group" aria-label="Категории роликов">
+          <button aria-pressed="true">Все</button>
+          <button aria-pressed="false">Сцены</button>
+          <button aria-pressed="false">Интерлюдии</button>
+          <button aria-pressed="false">Пробы</button>
+        </div>
+      </div>
+      <div class="grid"></div>
+      <template id="card">
+        <button type="button" class="card">
+          <span class="poster">
+            <img loading="lazy" alt="" width="896" height="504">
+            <span class="start"><svg aria-hidden="true"><use href="#play"/></svg></span>
+            <span class="duration"></span>
+          </span>
+          <span class="caption"></span>
+          <span class="series"></span>
+        </button>
+      </template>
+    </section>
+    <section class="support" id="support">
+      <div class="wrap columns">
+        <div id="about">
+          <div class="eyebrow">О проекте</div>
+          <h2>Поддержать проект</h2>
+          <p>Ночью Тюмень принадлежит вампирам. Кто-то получает первое задание от князя, кто-то следит за чужим окном с крыши девятиэтажки.</p>
+          <p>Эти истории мы сыграли за столом в Vampire: The Masquerade. Теперь превращаем записи наших игр в короткие ролики. Рисуем героев, пробуем разные стили анимации и озвучиваем сцены.</p>
+          <p>В ЮMoney сбор подписан «Благотворительность». Мы собираем деньги на творческий проект, чтобы оплатить генерацию кадров, анимацию и озвучку новых миниатюр.</p>
+        </div>
+        <div class="widget">
+          <iframe title="Поддержать проект через ЮMoney" src="https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1MA921ND180.261221&amp;" width="500" height="480" frameborder="0" allowtransparency="true" scrolling="no" loading="lazy"></iframe>
+          <a href="https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1MA921ND180.261221&amp;" rel="noopener" target="_blank">Открыть форму ЮMoney в новой вкладке ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap bar"><span>VTM Miniatures · Фанатский проект</span><a href="#top">Наверх ↑</a></footer>
+  <dialog aria-labelledby="video-title">
+    <div class="bar"><h2 id="video-title"></h2><button aria-label="Закрыть видео">×</button></div>
+    <video controls playsinline preload="none"></video>
+  </dialog>
+</body>
+</html>
