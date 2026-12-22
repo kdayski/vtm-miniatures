@@ -21,7 +21,8 @@ const isText = item => item.type === "Тексты";
 const path = item => {
   if (isArt(item)) return "images/" + item.id + ".webp";
   if (isSound(item)) return (item.type === "Музыка" ? "music/" : "voice/") + item.id + ".m4a";
-  return "media/" + item.id + ".mp4";
+  const version = ["opening", "vdaec6c09f563"].includes(item.id) ? "?v=eight-02" : "";
+  return "media/" + item.id + ".mp4" + version;
 };
 function resetMedia() {
   for (const el of [video, audio]) {
