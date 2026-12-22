@@ -27,8 +27,9 @@
   <link rel="icon" href="https://kdayski.github.io/vtm-miniatures/favicon.ico" sizes="64x64">
   <link rel="icon" href="https://kdayski.github.io/vtm-miniatures/icon.png" type="image/png" sizes="512x512">
   <link rel="apple-touch-icon" href="https://kdayski.github.io/vtm-miniatures/apple-touch-icon.png" sizes="180x180">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="gallery.js"></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script defer src="catalog.js"></script>
+  <script defer src="gallery.js?v=2"></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -67,14 +68,25 @@
     <section class="wrap gallery" id="gallery">
       <div class="heading">
         <h2>Галерея</h2>
-        <div class="filters" role="group" aria-label="Категории роликов">
-          <button aria-pressed="true">Все</button>
-          <button aria-pressed="false">Сцены</button>
-          <button aria-pressed="false">Интерлюдии</button>
-          <button aria-pressed="false">Пробы</button>
-        </div>
+        <input type="search" aria-label="Поиск по всей галерее" placeholder="Поиск по всей галерее">
+      </div>
+      <div class="filters" role="group" aria-label="Разделы галереи">
+        <button aria-pressed="true">Все</button>
+        <button>Эпизоды</button>
+        <button>Сцены</button>
+        <button>Интерлюдии</button>
+        <button>Пробы</button>
+        <button>Иллюстрации</button>
+        <button>Музыка</button>
+        <button>Голоса</button>
+        <button>Тексты</button>
+      </div>
+      <div class="bar results">
+        <span aria-live="polite"></span>
+        <select aria-label="Подборка" hidden></select>
       </div>
       <div class="grid"></div>
+      <button class="more" hidden>Показать ещё</button>
       <template id="card">
         <button type="button" class="card">
           <span class="poster">
@@ -105,8 +117,18 @@
   </main>
   <footer class="wrap bar"><span>VTM Miniatures · Фанатский проект</span><a href="#top">Наверх ↑</a></footer>
   <dialog aria-labelledby="video-title">
-    <div class="bar"><h2 id="video-title"></h2><button aria-label="Закрыть видео">×</button></div>
+    <div class="bar"><h2 id="video-title"></h2><button class="close" aria-label="Закрыть">×</button></div>
     <video controls playsinline preload="none"></video>
+    <img class="illustration" alt="" hidden>
+    <audio controls preload="none" hidden></audio>
+    <article hidden></article>
+    <div class="sequence" hidden>
+      <button aria-label="Назад">‹</button>
+      <select aria-label="Перейти к материалу"></select>
+      <button aria-label="Вперёд">›</button>
+    </div>
+    <a class="source" hidden>Открыть PDF ↗</a>
+    <p role="alert" hidden>Не удалось загрузить файл. Попробуйте открыть его ещё раз.</p>
   </dialog>
 </body>
 </html>

@@ -147,3 +147,38 @@ video {display:block;width:100%;aspect-ratio:16/9;max-height:calc(95dvh - 80px);
   :root {scroll-behavior:auto}
   *,*:before {transition:none!important}
 }
+[hidden] {display:none!important}
+.gallery input,select,.more {background:#151418;color:var(--ivory);font:500 14px Manrope,sans-serif;border:1px solid #ffffff36;border-radius:22px;padding:10px 18px;max-width:100%;min-width:0}
+select,.more {cursor:pointer}
+.gallery input {width:295px;min-height:44px;color-scheme:dark}
+.gallery input::placeholder {color:#b4aeb7}
+.filters {flex-wrap:wrap}
+.filters button {padding:9px 15px}
+.results {margin:20px 0 24px;color:#c3bfc5;font-size:13px;gap:12px;flex-wrap:wrap}
+.results select {font-size:13px;padding:7px 12px}
+.more {display:block;margin:40px auto 0;padding:13px 36px}
+.more:hover {border-color:var(--red)}
+.grid {align-items:start}
+.caption,.series,dialog h2 {overflow-wrap:anywhere}
+.poster.drawing img {object-fit:contain}
+.compact {width:100%;border-block-start:1px solid var(--line);padding-top:14px}
+.compact .symbol {display:grid;float:left;margin-right:15px;width:50px;height:60px;background:#32151d;color:#ff8793;font:600 30px var(--serif)}
+.compact .caption {margin:0 0 6px;font-size:24px}
+.compact:hover .caption {color:#ff8793}
+dialog {max-height:96dvh}
+dialog .bar {padding:10px 16px}
+dialog h2 {font-size:clamp(20px,3vw,30px)}
+dialog video,dialog .illustration {max-height:calc(94dvh - 140px);object-fit:contain;width:100%;background:#07070a;display:block}
+dialog audio {width:calc(100% - 36px);display:block;margin:20px auto;color-scheme:dark}
+dialog article {white-space:pre-line;overflow:auto;max-height:65dvh;font:normal clamp(17px,2vw,21px)/1.62 Georgia,serif;padding:20px max(5%,(100% - 70ch)/2);background:var(--ivory);color:#231b1c}
+dialog .source,dialog [role=alert] {display:block;padding:18px;text-align:center}
+.sequence {display:flex;align-items:center;justify-content:center;gap:12px;padding:10px}
+.sequence select {width:min(72%,420px)}
+.sequence button:disabled {opacity:.3;cursor:default}
+@media(max-width:800px){
+  .gallery input {width:100%;font-size:16px}
+  .filters button {font-size:13px;flex:1 0 auto;padding:10px 12px}
+  .sequence {gap:5px}
+  .results {margin:16px 0}
+  .results select {max-width:100%}
+}
