@@ -62,8 +62,10 @@ function playAt(i) {
   }
 }
 function openItem(item, list = visible) {
-  autoplay = item.type === "Эпизоды";
-  playlist = autoplay ? records.filter(r => r.type === "Сцены" && r.collection === item.title)
+  const scenes = item.type === "Эпизоды" ? records.filter(r => r.type === "Сцены" && r.collection === item.title) : [];
+  autoplay = scenes.length > 0;
+  playlist = autoplay ? scenes
+    : item.type === "Эпизоды" ? [item]
     : list.filter(r => r.type === item.type && (isText(item) || r.collection === item.collection));
   $(".sequence").hidden = playlist.length < 2;
   chapter.replaceChildren(...playlist.map((r, i) => new Option((i+1) + ". " + r.title, i)));
